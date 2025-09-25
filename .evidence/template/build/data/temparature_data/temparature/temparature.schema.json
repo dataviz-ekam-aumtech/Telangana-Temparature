@@ -1,0 +1,1 @@
+[{"name":"district","evidenceType":"string","typeFidelity":"precise"},{"name":"mandal","evidenceType":"string","typeFidelity":"precise"},{"name":"date","evidenceType":"date","typeFidelity":"precise"},{"name":"temp_min","evidenceType":"number","typeFidelity":"precise"},{"name":"temp_max","evidenceType":"number","typeFidelity":"precise"}]
